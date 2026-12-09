@@ -47,6 +47,18 @@
   .topline { display:flex; align-items:center; justify-content:space-between; gap:12px; margin-bottom:14px; }
   .topline .section-title { margin:0; }
   @media(max-width:480px) { .menu { grid-template-columns:1fr; } .word-row { gap:8px; } }
+  @import url('https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&display=swap');
+  #philipiocmd-site-banner{--ptext:#e8f5eb;--pmuted:#a9c1af;--pgreen:#70e39a;width:100%;box-sizing:border-box;padding:13px 20px;color:var(--ptext);background:linear-gradient(110deg,#0b120e,#13251a 58%,#102016);border:1px solid #2b4433;border-left:0;border-right:0;font-family:"Space Grotesk","Segoe UI",Arial,sans-serif}
+  #philipiocmd-site-banner *{box-sizing:border-box}
+  #philipiocmd-site-banner .philipiocmd-banner-inner{width:min(1180px,100%);margin:0 auto;display:flex;align-items:center;justify-content:space-between;gap:20px}
+  #philipiocmd-site-banner .philipiocmd-banner-copy{display:flex;flex-direction:column;gap:2px;min-width:0}
+  #philipiocmd-site-banner .philipiocmd-banner-eyebrow{font-size:9px;line-height:1.3;font-weight:700;letter-spacing:2px;color:var(--pgreen)}
+  #philipiocmd-site-banner strong{font-size:clamp(16px,2.5vw,21px);line-height:1.2;letter-spacing:.3px;color:#f0fff3}
+  #philipiocmd-site-banner .philipiocmd-banner-sub{font:400 12px/1.4 "Segoe UI",Arial,sans-serif;color:var(--pmuted)}
+  #philipiocmd-site-banner .philipiocmd-banner-button{flex:none;display:inline-flex;align-items:center;justify-content:center;gap:12px;padding:12px 19px;border:1px solid #5bdd83;border-radius:8px;background:linear-gradient(135deg,#36b968,#21894a);color:#04140a;text-decoration:none;font-size:12px;font-weight:700;letter-spacing:.8px;box-shadow:0 5px 18px #1c9b4a30;transition:transform .18s,filter .18s}
+  #philipiocmd-site-banner .philipiocmd-banner-button:hover{transform:translateY(-2px);filter:brightness(1.1)}
+  @media(max-width:560px){#philipiocmd-site-banner{padding:12px 14px}#philipiocmd-site-banner .philipiocmd-banner-inner{align-items:flex-start;flex-direction:column;gap:10px}#philipiocmd-site-banner .philipiocmd-banner-button{width:100%}}
+  @media(prefers-reduced-motion:reduce){#philipiocmd-site-banner .philipiocmd-banner-button{transition:none}}
 </style>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -56,42 +68,22 @@
     />
 </head>
 <body>
-  <div
-  style="
-    background-color: rgba(67, 17, 85, 0.85);
-    border: 2px solid #ff99ff;
-    border-radius: 12px;
-    padding: 12px 20px;
-    margin: 0 auto 24px auto;
-    max-width: 900px;
-    color: white;
-    font-family: 'Audiowide', sans-serif;
-    font-size: 14px;
-    display: flex;
-    flex-wrap: wrap;
-    justify-content: center;
-    align-items: center;
-    gap: 10px;
-    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
-  "
->
-  <span> Built by Philipiocmd — Check out my other projects at</span>
-  <a
-    href="https://philipiocmd.github.io"
-    target="_blank"
-    style="
-      color: #ff99ff;
-      text-decoration: underline;
-    "
-    >philipiocmd.github.io ↗</a
-  >
-</div>
 <main>
   <header>
     <h1>Vocabulary Trainer</h1>
     <p>English ↔ Spanish · Add words, review vocabulary, and practise</p>
   </header>
   <section class="panel" id="app" aria-live="polite"></section>
+<div id="philipiocmd-site-banner" role="region" aria-label="Visit Philipiocmd website">
+ <div class="philipiocmd-banner-inner">
+  <div class="philipiocmd-banner-copy">
+   <span class="philipiocmd-banner-eyebrow">MORE PROJECTS · MORE CREATIONS</span>
+   <strong>CHECK OUT MY SITE</strong>
+   <span class="philipiocmd-banner-sub">Discover my projects, tools and experiments.</span>
+  </div>
+  <a class="philipiocmd-banner-button" href="https://philipiocmd.github.io" target="_blank" rel="noopener noreferrer">VISIT WEBSITE <span aria-hidden="true">↗</span></a>
+ </div>
+</div>
 </main>
 <script>
 (() => {
